@@ -1,0 +1,71 @@
+body {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: black;
+    color: aliceblue;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+.proyectos{
+    padding: 30px;
+    text-align: center;
+}
+
+.hero{
+    background-color: #c4bebe;
+    padding: 10px 20px 30px 40px;
+    text-align: center;
+}
+
+.boton{
+    display: inline-block;
+    background-color: #222;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.boton:hover{
+    background-color: #555;
+}
+
+.contenedor-proyectos{
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+
+.tarjeta{
+    background-color: #ede6e6;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.imgp{
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+
+}
+
+footer{
+    background-color: #222;
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+}
+
